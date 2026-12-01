@@ -1,6 +1,6 @@
 displayName = Seth Parallax Camera (Split Mod)
 author = SoulMinf
-version = 1.2
+version = 1.3
 
 modReferences = Split
 
