@@ -1,0 +1,22 @@
+Configs: {
+	Config: {
+		SpeedOut.Tooltip: ""
+		SpeedIn.Tooltip: ""
+		MaxParallax.Tooltip: ""
+		EnableGroupB.Tooltip: ""
+		EnableGroupA.Tooltip: ""
+		DisplayName: Einstellungen
+		DetachDistanceTiles.Tooltip: ""
+		RotatingBlades.Tooltip: ""
+		Ultimate.Tooltip: ""
+	}
+}
+
+ParalaxOut: Parallax-Geschwindigkeit (zurück zum Spieler)
+ParalaxIn: Parallax-Geschwindigkeit (zum Boss)
+ParalaxStrength: Maximale Stärke des Parallax-Modus
+MaxRange: Maximale Reichweite des Parallax-Modus
+Tuning: Weitere Einstellungen
+EnableRotatingBlades: Parallax-Modus für Rotierende Klingen aktivieren
+EnableUltimate: Parallax-modus für Ultimate aktivieren
+EnableGroups: Parallax-Modus umschalten

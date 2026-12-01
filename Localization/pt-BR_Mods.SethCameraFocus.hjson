@@ -1,0 +1,22 @@
+Configs: {
+	Config: {
+		SpeedOut.Tooltip: ""
+		SpeedIn.Tooltip: ""
+		MaxParallax.Tooltip: ""
+		EnableGroupB.Tooltip: ""
+		EnableGroupA.Tooltip: ""
+		DisplayName: Configurações
+		DetachDistanceTiles.Tooltip: ""
+		RotatingBlades.Tooltip: ""
+		Ultimate.Tooltip: ""
+	}
+}
+
+ParalaxOut: Velocidade de paralaxe ao afastar
+ParalaxIn: Velocidade de paralaxe ao aproximar
+ParalaxStrength: Intensidade máxima de paralaxe
+MaxRange: Distância máxima do chefão
+Tuning: Algumas configurações
+EnableRotatingBlades: Habilitar paralaxe para Lâminas Giratórias
+EnableUltimate: Habilitar paralaxe para a Ultimate (Supremo)
+EnableGroups: Alternar paralaxe

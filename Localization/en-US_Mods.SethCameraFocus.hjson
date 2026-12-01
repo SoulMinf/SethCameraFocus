@@ -5,7 +5,7 @@ Configs: {
 		MaxParallax.Tooltip: ""
 		EnableGroupB.Tooltip: ""
 		EnableGroupA.Tooltip: ""
-		DisplayName: Config
+		DisplayName: Settings
 		DetachDistanceTiles.Tooltip: ""
 		RotatingBlades.Tooltip: ""
 		Ultimate.Tooltip: ""
